@@ -20,7 +20,7 @@ This macro checks to see if you are in the chat channel and if so then it sends 
 6c: The message can be changed
 
 Reference:
-```/script c="_Channel_Name_";i,n=GetChannelName(c);if i==0 then JoinChannelByName(c);ChatFrame_AddChannel(ChatFrame1,c);else if select(2, GetSpellCooldown('_Ability_Name_)) == 0 then SendChatMessage("_Your_Recruitment_Msg__c","CHANNEL","ORCISH",i);end; end
-/cast Unleash Life```
+`/script c="_Channel_Name_";i,n=GetChannelName(c);if i==0 then JoinChannelByName(c);ChatFrame_AddChannel(ChatFrame1,c);else if select(2, GetSpellCooldown('_Ability_Name_)) == 0 then SendChatMessage("_Your_Recruitment_Msg__c","CHANNEL","ORCISH",i);end; end
+/cast Unleash Life`
 
 If you need help please @Megalithe#9863
